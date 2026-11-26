@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog | EMicroLearn</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/subpages.css" />
+  </head>
+  <body data-page="blog.html" data-title="Blog">
+    <div id="header-placeholder"></div>
+
+    <main>
+      <!-- Light Blue/Gray Tinted Header with Search & Category Filters -->
+      <section
+        class="bg-gradient-to-b from-[#E6F4FA] via-[#EEF4FA] to-[#F4F8FC] pt-10 pb-14 border-b border-slate-200/70"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div id="breadcrumb-placeholder"></div>
+
+          <div
+            class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mt-4"
+          >
+            <div class="max-w-2xl">
+              <span
+                class="inline-flex items-center gap-1.5 bg-white text-[#0076A8] text-xs font-bold px-4 py-1.5 rounded-full shadow-sm border border-slate-100"
+              >
+                <i
+                  data-lucide="book-open-check"
+                  class="w-3.5 h-3.5 text-[#E953A0]"
+                ></i>
+                Educational Insights & Articles
+              </span>
+              <h1
+                class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight text-[#10243D] mt-4"
+              >
+                Educational <span class="text-[#0076A8]">Blog</span>
+              </h1>
+              <p
+                class="text-slate-600 text-sm sm:text-base lg:text-lg leading-relaxed mt-3"
+              >
+                Expert insights and practical strategies across interactive
+                learning, language mastery, and educational games.
+              </p>
+            </div>
+
+            <!-- Live Search Bar -->
+            <div class="w-full lg:w-80">
+              <div class="relative">
+                <input
+                  type="text"
+                  id="blog-search"
+                  placeholder="Search articles..."
+                  class="w-full bg-white text-sm text-[#10243D] placeholder-slate-400 pr-4 pl-11 py-3 rounded-full border border-slate-200 shadow-sm focus:outline-none focus:border-[#0076A8] transition"
+                />
+                <i
+                  data-lucide="search"
+                  class="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2"
+                ></i>
+              </div>
+            </div>
+          </div>
+
+          <!-- Category Filter Pills -->
+          <div
+            class="flex flex-wrap items-center gap-2.5 mt-8"
+            id="blog-filters"
+          >
+            <button
+              data-category="all"
+              class="blog-filter-btn active px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-[#0076A8] text-white shadow-sm transition"
+            >
+              All
+            </button>
+            <button
+              data-category="interactive"
+              class="blog-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-[#0076A8] hover:text-[#0076A8] transition"
+            >
+              Interactive Learning
+            </button>
+            <button
+              data-category="languages"
+              class="blog-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-[#0076A8] hover:text-[#0076A8] transition"
+            >
+              Languages
+            </button>
+            <button
+              data-category="games"
+              class="blog-filter-btn px-5 py-2 rounded-full text-xs sm:text-sm font-bold bg-white text-slate-600 border border-slate-200 hover:border-[#0076A8] hover:text-[#0076A8] transition"
+            >
+              Educational Games
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Articles Grid -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+        <div
+          class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-7"
+          id="blog-grid"
+        >
+          <!-- Card 1 -->
+          <article
+            class="blog-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg border border-slate-100 flex flex-col transition duration-300"
+            data-category="interactive"
+          >
+            <div class="aspect-[16/10] bg-slate-100 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
+                alt="How Interactive Books Transform Student Comprehension"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span
+                  class="bg-[#E6F4FA] text-[#0076A8] text-xs font-bold px-3 py-1 rounded-full"
+                >
+                  Interactive Learning
+                </span>
+                <span class="text-xs text-slate-400">Nov 15, 2026</span>
+              </div>
+              <h2 class="text-lg font-bold text-[#10243D] leading-snug">
+                How Interactive Books Transform Student Comprehension
+              </h2>
+              <p
+                class="text-slate-600 text-sm leading-relaxed mt-2 line-clamp-2 flex-1"
+              >
+                Discover how synchronized audio, rich visuals, and instant
+                self-checks turn passive reading into active discovery.
+              </p>
+              <a
+                href="article-detail.html"
+                class="inline-flex items-center gap-1.5 text-sm font-bold text-[#0076A8] hover:text-[#E953A0] transition mt-4"
+              >
+                Read More &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article
+            class="blog-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg border border-slate-100 flex flex-col transition duration-300"
+            data-category="languages"
+          >
+            <div class="aspect-[16/10] bg-slate-100 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80"
+                alt="Building Language Fluency Through Real-World Scenarios"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span
+                  class="bg-[#FCE7F3] text-[#E953A0] text-xs font-bold px-3 py-1 rounded-full"
+                >
+                  Languages
+                </span>
+                <span class="text-xs text-slate-400">Nov 10, 2026</span>
+              </div>
+              <h2 class="text-lg font-bold text-[#10243D] leading-snug">
+                Building Language Fluency Through Real-World Scenarios
+              </h2>
+              <p
+                class="text-slate-600 text-sm leading-relaxed mt-2 line-clamp-2 flex-1"
+              >
+                Why pairing active listening with guided dialogues accelerates
+                confidence in both Arabic and English.
+              </p>
+              <a
+                href="article-detail.html"
+                class="inline-flex items-center gap-1.5 text-sm font-bold text-[#0076A8] hover:text-[#E953A0] transition mt-4"
+              >
+                Read More &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article
+            class="blog-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg border border-slate-100 flex flex-col transition duration-300"
+            data-category="games"
+          >
+            <div class="aspect-[16/10] bg-slate-100 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                alt="The Impact of Educational Games on Critical Thinking"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span
+                  class="bg-[#EEF2FF] text-[#4F46E5] text-xs font-bold px-3 py-1 rounded-full"
+                >
+                  Educational Games
+                </span>
+                <span class="text-xs text-slate-400">Nov 04, 2026</span>
+              </div>
+              <h2 class="text-lg font-bold text-[#10243D] leading-snug">
+                The Impact of Educational Games on Critical Thinking
+              </h2>
+              <p
+                class="text-slate-600 text-sm leading-relaxed mt-2 line-clamp-2 flex-1"
+              >
+                How structured gamification simplifies math and science concepts
+                while motivating self-paced mastery.
+              </p>
+              <a
+                href="article-detail.html"
+                class="inline-flex items-center gap-1.5 text-sm font-bold text-[#0076A8] hover:text-[#E953A0] transition mt-4"
+              >
+                Read More &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article
+            class="blog-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg border border-slate-100 flex flex-col transition duration-300"
+            data-category="interactive"
+          >
+            <div class="aspect-[16/10] bg-slate-100 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80"
+                alt="5 Strategies to Boost Engagement in Live Virtual Lessons"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span
+                  class="bg-[#E6F4FA] text-[#0076A8] text-xs font-bold px-3 py-1 rounded-full"
+                >
+                  Interactive Learning
+                </span>
+                <span class="text-xs text-slate-400">Oct 28, 2026</span>
+              </div>
+              <h2 class="text-lg font-bold text-[#10243D] leading-snug">
+                5 Strategies to Boost Engagement in Live Virtual Lessons
+              </h2>
+              <p
+                class="text-slate-600 text-sm leading-relaxed mt-2 line-clamp-2 flex-1"
+              >
+                Actionable techniques using collaborative whiteboards and
+                breakout rooms to keep every learner involved.
+              </p>
+              <a
+                href="article-detail.html"
+                class="inline-flex items-center gap-1.5 text-sm font-bold text-[#0076A8] hover:text-[#E953A0] transition mt-4"
+              >
+                Read More &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article
+            class="blog-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg border border-slate-100 flex flex-col transition duration-300"
+            data-category="languages"
+          >
+            <div class="aspect-[16/10] bg-slate-100 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80"
+                alt="How Illustrated Digital Stories Expand Early Vocabulary"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span
+                  class="bg-[#FCE7F3] text-[#E953A0] text-xs font-bold px-3 py-1 rounded-full"
+                >
+                  Languages
+                </span>
+                <span class="text-xs text-slate-400">Oct 20, 2026</span>
+              </div>
+              <h2 class="text-lg font-bold text-[#10243D] leading-snug">
+                How Illustrated Digital Stories Expand Early Vocabulary
+              </h2>
+              <p
+                class="text-slate-600 text-sm leading-relaxed mt-2 line-clamp-2 flex-1"
+              >
+                Exploring how leveled digital libraries nurture reading habits
+                and rich vocabulary in young learners.
+              </p>
+              <a
+                href="article-detail.html"
+                class="inline-flex items-center gap-1.5 text-sm font-bold text-[#0076A8] hover:text-[#E953A0] transition mt-4"
+              >
+                Read More &rarr;
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article
+            class="blog-card bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-lg border border-slate-100 flex flex-col transition duration-300"
+            data-category="games"
+          >
+            <div class="aspect-[16/10] bg-slate-100 overflow-hidden">
+              <img
+                src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80"
+                alt="Designing Classroom Learning Challenges for Teamwork"
+                class="w-full h-full object-cover hover:scale-105 transition duration-500"
+              />
+            </div>
+            <div class="p-6 flex-1 flex flex-col">
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span
+                  class="bg-[#EEF2FF] text-[#4F46E5] text-xs font-bold px-3 py-1 rounded-full"
+                >
+                  Educational Games
+                </span>
+                <span class="text-xs text-slate-400">Oct 12, 2026</span>
+              </div>
+              <h2 class="text-lg font-bold text-[#10243D] leading-snug">
+                Designing Classroom Learning Challenges for Teamwork
+              </h2>
+              <p
+                class="text-slate-600 text-sm leading-relaxed mt-2 line-clamp-2 flex-1"
+              >
+                Best pedagogical practices for integrating smart quizzes and
+                collaborative challenges into weekly lessons.
+              </p>
+              <a
+                href="article-detail.html"
+                class="inline-flex items-center gap-1.5 text-sm font-bold text-[#0076A8] hover:text-[#E953A0] transition mt-4"
+              >
+                Read More &rarr;
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="blog-empty" class="hidden text-center py-14">
+          <p class="text-slate-500 font-semibold">
+            No articles match your search criteria.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../components/header.js"></script>
+    <script src="../components/breadcrumb.js"></script>
+    <script src="../components/footer.js"></script>
+    <script>
+      lucide.createIcons();
+
+      const filterBtns = document.querySelectorAll(".blog-filter-btn");
+      const blogCards = document.querySelectorAll(".blog-card");
+      const searchInput = document.getElementById("blog-search");
+      const emptyState = document.getElementById("blog-empty");
+      let activeCategory = "all";
+
+      function filterArticles() {
+        const query = searchInput.value.trim().toLowerCase();
+        let visibleCount = 0;
+
+        blogCards.forEach((card) => {
+          const matchesCategory =
+            activeCategory === "all" ||
+            card.dataset.category === activeCategory;
+          const matchesSearch = card.textContent.toLowerCase().includes(query);
+
+          if (matchesCategory && matchesSearch) {
+            card.classList.remove("hidden");
+            visibleCount++;
+          } else {
+            card.classList.add("hidden");
+          }
+        });
+
+        emptyState.classList.toggle("hidden", visibleCount > 0);
+      }
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => {
+            b.classList.remove("bg-[#0076A8]", "text-white", "active");
+            b.classList.add("bg-white", "text-slate-600");
+          });
+          btn.classList.add("bg-[#0076A8]", "text-white", "active");
+          btn.classList.remove("bg-white", "text-slate-600");
+
+          activeCategory = btn.dataset.category;
+          filterArticles();
+        });
+      });
+
+      searchInput.addEventListener("input", filterArticles);
+    </script>
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>

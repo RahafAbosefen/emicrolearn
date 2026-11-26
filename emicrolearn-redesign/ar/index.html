@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EMicroLearn | منصة تعليم رقمي متكاملة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/home.css" />
+  </head>
+  <body data-page="index.html">
+    <!-- Unified Header -->
+    <div id="header-placeholder"></div>
+
+    <main>
+      <!-- 1. Hero Section (البانر البانورامي الممتد بالكامل) -->
+      <!-- 1. Hero Section (النص على اليمين والبنت على اليسار) -->
+      <!-- 1. Hero Section (النص على اليمين والبنت على اليسار) -->
+      <section
+        class="relative min-h-[400px] lg:min-h-[490px] flex items-center bg-[#10243D] overflow-hidden"
+      >
+        <!-- الخلفية البانورامية الممتدة -->
+        <div class="absolute inset-0 z-0">
+          <img
+            src="../assets/images/backgroundHomeAR.png"
+            alt="نتعلم اليوم لنصنع المستقبل"
+            class="w-full h-full object-cover object-[20%_center] md:object-[35%_center] lg:object-center"
+          />
+          <!-- التدرج الداكن المدمج لضمان وضوح النصوص -->
+          <div
+            class="absolute inset-0 bg-gradient-to-r from-transparent via-[#10243d]/30 to-[#10243d]/80 lg:to-[#10243d]/90"
+          ></div>
+        </div>
+
+        <!-- محتوى النصوص والأزرار -->
+        <div
+          class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-12 lg:py-20"
+        >
+          <div class="grid lg:grid-cols-12 gap-8 items-center">
+            <!-- العمود الأول في RTL = جهة اليمين (المساحة الفارغة للنصوص) -->
+            <div
+              class="lg:col-span-6 space-y-6 text-center lg:text-right max-w-2xl lg:max-w-none mx-auto lg:mx-0"
+            >
+              <span
+                class="inline-block bg-[#E953A0]/10 text-[#E953A0] text-xs font-bold px-4 py-1.5 rounded-full border border-[#E953A0]/20"
+                >منصة EMicroLearn</span
+              >
+
+              <h1
+                class="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight"
+              >
+                نتعلّم اليوم <br class="hidden sm:inline" />
+                <span
+                  class="text-[#36C4DF] underline decoration-[#36C4DF]/40 decoration-4 underline-offset-8"
+                  >لنصنع المستقبل</span
+                >
+              </h1>
+
+              <p
+                class="text-slate-200 text-sm sm:text-base lg:text-lg font-medium leading-relaxed max-w-lg mx-auto lg:mx-0"
+              >
+                منصة تعليمية رقمية متكاملة توفر محتوى تفاعلياً وأدوات تعلم حديثة
+                للطلاب والمعلمين والمؤسسات التعليمية.
+              </p>
+
+              <!-- الأزرار التفاعلية -->
+              <div
+                class="flex flex-wrap justify-center lg:justify-start gap-4 pt-2"
+              >
+                <a
+                  href="services.html"
+                  class="bg-[#E953A0] hover:bg-[#d6418e] text-white font-bold px-8 py-3.5 rounded-full shadow-lg transition duration-300 flex items-center gap-2"
+                >
+                  <span>استكشف خدماتنا</span>
+                  <i data-lucide="arrow-left" class="w-5 h-5"></i>
+                </a>
+                <a
+                  href="contact.html"
+                  class="bg-white hover:bg-slate-50 text-[#0076A8] font-bold px-8 py-3.5 rounded-full border-2 border-[#0076A8]/30 hover:border-[#0076A8] shadow-sm transition duration-300 flex items-center gap-2"
+                >
+                  <i data-lucide="play-circle" class="w-5 h-5"></i>
+                  <span>ابدأ الآن</span>
+                </a>
+              </div>
+            </div>
+
+            <!-- العمود الثاني في RTL = جهة اليسار (متروك فارغاً برمجياً لعدم تغطية الفتاة) -->
+            <div class="hidden lg:block lg:col-span-6"></div>
+          </div>
+        </div>
+      </section>
+      <!-- 2. شريط الميزات السريع الملتصق بالأسفل -->
+      <section
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20"
+      >
+        <div
+          class="bg-white/95 backdrop-blur-md rounded-2xl shadow-xl border border-slate-100 p-4 sm:p-6 grid grid-cols-2 lg:grid-cols-4 gap-4"
+        >
+          <div
+            class="flex items-center justify-center lg:justify-start gap-3 px-3"
+          >
+            <div
+              class="w-10 h-10 rounded-xl bg-[#E953A0]/10 text-[#E953A0] flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="layers" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs sm:text-sm font-bold text-[#10243D]">
+              محتوى تعليمي غني ومتنوع
+            </p>
+          </div>
+
+          <div
+            class="flex items-center justify-center lg:justify-start gap-3 px-3 border-r border-slate-100"
+          >
+            <div
+              class="w-10 h-10 rounded-xl bg-[#E953A0]/10 text-[#E953A0] flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="gamepad-2" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs sm:text-sm font-bold text-[#10243D]">
+              تجربة تعلم تفاعلية وممتعة
+            </p>
+          </div>
+
+          <div
+            class="flex items-center justify-center lg:justify-start gap-3 px-3 border-t lg:border-t-0 lg:border-r border-slate-100 pt-3 lg:pt-0"
+          >
+            <div
+              class="w-10 h-10 rounded-xl bg-[#0076A8]/10 text-[#0076A8] flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="users" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs sm:text-sm font-bold text-[#10243D]">
+              دعم للمعلمين والمؤسسات
+            </p>
+          </div>
+
+          <div
+            class="flex items-center justify-center lg:justify-start gap-3 px-3 border-t lg:border-t-0 border-r border-slate-100 pt-3 lg:pt-0"
+          >
+            <div
+              class="w-10 h-10 rounded-xl bg-[#36C4DF]/15 text-[#0076A8] flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="laptop" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs sm:text-sm font-bold text-[#10243D]">
+              متاح في أي وقت ومن أي مكان
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. شبكة الخدمات الست بالصور -->
+      <section
+        id="services"
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20"
+      >
+        <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+          <div
+            class="inline-flex items-center gap-3 text-xs font-bold text-[#E953A0]"
+          >
+            <span class="w-8 h-0.5 bg-[#E953A0] rounded-full"></span>
+            <span>خدماتنا التعليمية</span>
+            <span class="w-8 h-0.5 bg-[#E953A0] rounded-full"></span>
+          </div>
+          <h2 class="text-3xl sm:text-4xl font-bold text-[#10243D]">
+            حلول رقمية متكاملة تدعم التعلم الحديث
+          </h2>
+          <p class="text-slate-600 text-sm sm:text-base">
+            مجموعة من الخدمات والأدوات التعليمية المصممة لتلبية احتياجات المتعلم
+            والمعلم والمؤسسات التعليمية.
+          </p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div
+            class="home-service-card bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md grid grid-cols-12 gap-4 items-center"
+          >
+            <div class="col-span-7 space-y-2">
+              <div
+                class="w-9 h-9 rounded-lg bg-[#0076A8]/10 text-[#0076A8] flex items-center justify-center"
+              >
+                <i data-lucide="book-open" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold">الكتب التفاعلية</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                كتب رقمية تفاعلية تجعل التعلم أكثر تشويقاً وفاعلية.
+              </p>
+              <a
+                href="interactive-books.html"
+                class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#E953A0]/10 text-[#E953A0] hover:bg-[#E953A0] hover:text-white transition"
+                >&larr;</a
+              >
+            </div>
+            <div class="col-span-5">
+              <img
+                src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=400&q=80"
+                alt="الكتب التفاعلية"
+                class="w-full h-32 object-cover rounded-xl"
+              />
+            </div>
+          </div>
+
+          <div
+            class="home-service-card bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md grid grid-cols-12 gap-4 items-center"
+          >
+            <div class="col-span-7 space-y-2">
+              <div
+                class="w-9 h-9 rounded-lg bg-[#E953A0]/10 text-[#E953A0] flex items-center justify-center"
+              >
+                <i data-lucide="languages" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold">تعلم اللغات</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                برامج متقدمة لتعلم اللغات بطرق تفاعلية وعملية تناسب جميع
+                المستويات.
+              </p>
+              <a
+                href="services.html"
+                class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#E953A0]/10 text-[#E953A0] hover:bg-[#E953A0] hover:text-white transition"
+                >&larr;</a
+              >
+            </div>
+            <div class="col-span-5">
+              <img
+                src="https://images.unsplash.com/photo-1543269865-cbf427effbad?auto=format&fit=crop&w=400&q=80"
+                alt="تعلم اللغات"
+                class="w-full h-32 object-cover rounded-xl"
+              />
+            </div>
+          </div>
+
+          <div
+            class="home-service-card bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md grid grid-cols-12 gap-4 items-center"
+          >
+            <div class="col-span-7 space-y-2">
+              <div
+                class="w-9 h-9 rounded-lg bg-[#36C4DF]/15 text-[#0076A8] flex items-center justify-center"
+              >
+                <i data-lucide="video" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold">الحصص الافتراضية</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                بيئة تعلم مباشرة وتفاعلية تجمع المعلمين والطلاب في أي وقت وأي
+                مكان.
+              </p>
+              <a
+                href="services.html"
+                class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#E953A0]/10 text-[#E953A0] hover:bg-[#E953A0] hover:text-white transition"
+                >&larr;</a
+              >
+            </div>
+            <div class="col-span-5">
+              <img
+                src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=400&q=80"
+                alt="الحصص الافتراضية"
+                class="w-full h-32 object-cover rounded-xl"
+              />
+            </div>
+          </div>
+
+          <div
+            class="home-service-card bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md grid grid-cols-12 gap-4 items-center"
+          >
+            <div class="col-span-7 space-y-2">
+              <div
+                class="w-9 h-9 rounded-lg bg-[#0076A8]/10 text-[#0076A8] flex items-center justify-center"
+              >
+                <i data-lucide="library" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold">المكتبة الرقمية</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                مكتبة غنية بالكتب والموارد التعليمية المتنوعة في مختلف المجالات.
+              </p>
+              <a
+                href="services.html"
+                class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#E953A0]/10 text-[#E953A0] hover:bg-[#E953A0] hover:text-white transition"
+                >&larr;</a
+              >
+            </div>
+            <div class="col-span-5">
+              <img
+                src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=400&q=80"
+                alt="المكتبة الرقمية"
+                class="w-full h-32 object-cover rounded-xl"
+              />
+            </div>
+          </div>
+
+          <div
+            class="home-service-card bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md grid grid-cols-12 gap-4 items-center"
+          >
+            <div class="col-span-7 space-y-2">
+              <div
+                class="w-9 h-9 rounded-lg bg-[#E953A0]/10 text-[#E953A0] flex items-center justify-center"
+              >
+                <i data-lucide="gamepad-2" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold">الألعاب التعليمية</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                ألعاب تفاعلية ممتعة تعزز الفهم والمهارات بأسلوب تطبيقي.
+              </p>
+              <a
+                href="services.html"
+                class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#E953A0]/10 text-[#E953A0] hover:bg-[#E953A0] hover:text-white transition"
+                >&larr;</a
+              >
+            </div>
+            <div class="col-span-5">
+              <img
+                src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=400&q=80"
+                alt="الألعاب التعليمية"
+                class="w-full h-32 object-cover rounded-xl"
+              />
+            </div>
+          </div>
+
+          <div
+            class="home-service-card bg-white p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md grid grid-cols-12 gap-4 items-center"
+          >
+            <div class="col-span-7 space-y-2">
+              <div
+                class="w-9 h-9 rounded-lg bg-[#36C4DF]/15 text-[#0076A8] flex items-center justify-center"
+              >
+                <i data-lucide="lightbulb" class="w-5 h-5"></i>
+              </div>
+              <h3 class="text-base font-bold">منصة تعليم متكاملة</h3>
+              <p class="text-xs text-slate-600 leading-relaxed">
+                بيئة رقمية حديثة لإدارة وتقديم المحتوى التعليمي بكل سهولة
+                ومرونة.
+              </p>
+              <a
+                href="services.html"
+                class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-[#E953A0]/10 text-[#E953A0] hover:bg-[#E953A0] hover:text-white transition"
+                >&larr;</a
+              >
+            </div>
+            <div class="col-span-5">
+              <img
+                src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=400&q=80"
+                alt="منصة تعليم متكاملة"
+                class="w-full h-32 object-cover rounded-xl"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. بانر الكتب التفاعلية بالصورة -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div
+          class="bg-gradient-to-l from-[#E6F4FA] via-white to-[#DDF2FA] rounded-3xl overflow-hidden border border-slate-200/70 grid lg:grid-cols-12 items-center shadow-md"
+        >
+          <div class="lg:col-span-4 h-56 lg:h-full">
+            <img
+              src="https://images.unsplash.com/photo-1593508512255-86ab42a8e620?auto=format&fit=crop&w=700&q=80"
+              alt="تجربة قراءة تفاعلية"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <div
+            class="lg:col-span-8 p-8 sm:p-10 flex flex-col lg:flex-row items-center justify-between gap-6"
+          >
+            <div class="space-y-2 text-center lg:text-right">
+              <span class="text-xs font-bold text-[#E953A0]"
+                >الكتب التفاعلية</span
+              >
+              <h2 class="text-2xl sm:text-3xl font-bold text-[#10243D]">
+                تجربة قراءة تفاعلية تنقل المعرفة إلى مستوى جديد
+              </h2>
+              <p class="text-slate-600 text-sm sm:text-base">
+                كتب رقمية غنية بالوسائط التفاعلية (صور، فيديو، صوت، أنشطة
+                وتمارين) تجعل التعلم أكثر متعة وفاعلية.
+              </p>
+            </div>
+            <a
+              href="interactive-books.html"
+              class="shrink-0 bg-[#E953A0] hover:bg-[#d6418e] text-white font-bold px-8 py-3.5 rounded-full shadow-lg transition"
+              >استكشف الكتب التفاعلية &larr;</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. شركاؤنا في النجاح -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div class="text-center mb-8">
+          <span class="text-xs font-bold text-[#E953A0]"
+            >شركاؤنا في النجاح</span
+          >
+          <p class="text-xs text-slate-500 mt-1">
+            نتعاون مع مؤسسات تعليمية ومبادرات رائدة لتقديم أفضل تجربة تعليمية
+            رقمية.
+          </p>
+        </div>
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div
+            class="bg-white p-4 rounded-xl border border-slate-100 flex items-center gap-3 shadow-sm"
+          >
+            <div
+              class="w-10 h-10 rounded-lg bg-[#0076A8]/10 text-[#0076A8] flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="handshake" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs font-bold text-[#10243D]">
+              موثوقة من المدارس والمؤسسات
+            </p>
+          </div>
+          <div
+            class="bg-white p-4 rounded-xl border border-slate-100 flex items-center gap-3 shadow-sm"
+          >
+            <div
+              class="w-10 h-10 rounded-lg bg-[#36C4DF]/15 text-[#0076A8] flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="layers" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs font-bold text-[#10243D]">
+              محتوى متوافق مع المناهج
+            </p>
+          </div>
+          <div
+            class="bg-white p-4 rounded-xl border border-slate-100 flex items-center gap-3 shadow-sm"
+          >
+            <div
+              class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-600 flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="shield-check" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs font-bold text-[#10243D]">
+              بيئة تعلم آمنة وموثوقة
+            </p>
+          </div>
+          <div
+            class="bg-white p-4 rounded-xl border border-slate-100 flex items-center gap-3 shadow-sm"
+          >
+            <div
+              class="w-10 h-10 rounded-lg bg-[#E953A0]/10 text-[#E953A0] flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="cloud" class="w-5 h-5"></i>
+            </div>
+            <p class="text-xs font-bold text-[#10243D]">
+              حلول مرنة وقابلة للتوسع
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. آخر المقالات -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        <div class="flex items-center justify-between mb-8">
+          <h2 class="text-2xl sm:text-3xl font-bold text-[#10243D]">
+            آخر <span class="text-[#0076A8]">المقالات</span>
+          </h2>
+          <a
+            href="services.html"
+            class="text-xs font-bold text-[#E953A0] hover:underline"
+            >عرض كل المقالات &larr;</a
+          >
+        </div>
+        <div class="grid md:grid-cols-3 gap-6">
+          <article
+            class="home-blog-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80"
+              alt="الذكاء الاصطناعي في التعليم"
+              class="w-full h-44 object-cover"
+            />
+            <div class="p-5 space-y-2">
+              <span
+                class="text-[11px] font-bold text-[#0076A8] bg-[#0076A8]/10 px-2.5 py-0.5 rounded-full"
+                >التعلم الرقمي</span
+              >
+              <h3 class="font-bold text-sm text-[#10243D] pt-1">
+                الذكاء الاصطناعي في التعليم الرقمي: فرص وتحديات
+              </h3>
+              <p class="text-[11px] text-slate-400">20 نوفمبر 2026</p>
+            </div>
+          </article>
+          <article
+            class="home-blog-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=600&q=80"
+              alt="الحصص الافتراضية"
+              class="w-full h-44 object-cover"
+            />
+            <div class="p-5 space-y-2">
+              <span
+                class="text-[11px] font-bold text-[#E953A0] bg-[#E953A0]/10 px-2.5 py-0.5 rounded-full"
+                >الحصص الافتراضية</span
+              >
+              <h3 class="font-bold text-sm text-[#10243D] pt-1">
+                كيف تجعل الحصص الافتراضية أكثر تفاعلية؟
+              </h3>
+              <p class="text-[11px] text-slate-400">15 نوفمبر 2026</p>
+            </div>
+          </article>
+          <article
+            class="home-blog-card bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 hover:shadow-md"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=600&q=80"
+              alt="الألعاب التعليمية"
+              class="w-full h-44 object-cover"
+            />
+            <div class="p-5 space-y-2">
+              <span
+                class="text-[11px] font-bold text-purple-600 bg-purple-500/10 px-2.5 py-0.5 rounded-full"
+                >الألعاب التعليمية</span
+              >
+              <h3 class="font-bold text-sm text-[#10243D] pt-1">
+                دور الألعاب التعليمية في رفع التحصيل الدراسي
+              </h3>
+              <p class="text-[11px] text-slate-400">10 نوفمبر 2026</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <!-- Unified Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script src="../components/header.js"></script>
+    <script src="../components/footer.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>

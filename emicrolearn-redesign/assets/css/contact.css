@@ -1,0 +1,29 @@
+/* =========================================================
+   Contact Page Specific Styles (Shared between EN & AR)
+   ========================================================= */
+
+html[dir="ltr"] .contact-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(244, 248, 252, 0.94) 0%,
+    rgba(230, 244, 250, 0.7) 48%,
+    rgba(230, 244, 250, 0) 100%
+  );
+}
+
+html[dir="rtl"] .contact-hero-overlay {
+  background: linear-gradient(
+    270deg,
+    rgba(244, 248, 252, 0.94) 0%,
+    rgba(230, 244, 250, 0.7) 48%,
+    rgba(230, 244, 250, 0) 100%
+  );
+}
+
+html[dir="ltr"] .contact-cta-bg {
+  background: linear-gradient(90deg, #0076a8 0%, #1089bd 50%, #36c4df 100%);
+}
+
+html[dir="rtl"] .contact-cta-bg {
+  background: linear-gradient(270deg, #0076a8 0%, #1089bd 50%, #36c4df 100%);
+}

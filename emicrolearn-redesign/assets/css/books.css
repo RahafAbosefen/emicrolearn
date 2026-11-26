@@ -1,0 +1,37 @@
+/* =========================================================
+   Interactive Books Page Specific Styles (Shared EN & AR)
+   ========================================================= */
+
+html[dir="ltr"] .books-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(244, 248, 252, 0.94) 0%,
+    rgba(230, 244, 250, 0.7) 48%,
+    rgba(230, 244, 250, 0) 100%
+  );
+}
+
+html[dir="rtl"] .books-hero-overlay {
+  background: linear-gradient(
+    270deg,
+    rgba(244, 248, 252, 0.94) 0%,
+    rgba(230, 244, 250, 0.7) 48%,
+    rgba(230, 244, 250, 0) 100%
+  );
+}
+
+html[dir="ltr"] .books-outcomes-bg {
+  background: linear-gradient(90deg, #e6f4fa 0%, #ffffff 50%, #e6f4fa 100%);
+}
+
+html[dir="rtl"] .books-outcomes-bg {
+  background: linear-gradient(270deg, #e6f4fa 0%, #ffffff 50%, #e6f4fa 100%);
+}
+
+html[dir="ltr"] .books-cta-bg {
+  background: linear-gradient(90deg, #0076a8 0%, #1089bd 50%, #36c4df 100%);
+}
+
+html[dir="rtl"] .books-cta-bg {
+  background: linear-gradient(270deg, #0076a8 0%, #1089bd 50%, #36c4df 100%);
+}

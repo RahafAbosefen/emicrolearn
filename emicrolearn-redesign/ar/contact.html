@@ -1,0 +1,444 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>اتصل بنا | EMicroLearn</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/contact.css" />
+  </head>
+  <body data-page="contact.html" data-title="اتصل بنا">
+    <!-- Unified Header -->
+    <div id="header-placeholder"></div>
+
+    <main>
+      <!-- 1. Full-Bleed Panoramic Hero Banner (النص على اليمين والصورة على اليسار) -->
+      <section
+        class="relative min-h-[400px] lg:min-h-[490px] flex items-center bg-[#E6F4FA] border-b border-slate-200/60 overflow-hidden"
+      >
+        <!-- الخلفية البانورامية الممتدة -->
+        <div class="absolute inset-0 z-0">
+          <img
+            src="../assets/images/backgroundContactAR.png"
+            alt="تواصل مع فريق EMicroLearn"
+            class="w-full h-full object-cover object-[25%_center] md:object-[35%_center] lg:object-center"
+          />
+          <!-- التدرج الفاتح المدمج من اليمين لضمان وضوح النصوص -->
+          <div class="contact-hero-overlay absolute inset-0"></div>
+        </div>
+
+        <!-- محتوى الـ Hero -->
+        <div
+          class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-12 lg:py-16"
+        >
+          <div class="grid lg:grid-cols-12 gap-8 items-center">
+            <!-- العمود الأول في RTL = جهة اليمين (النصوص والأزرار) -->
+            <div
+              class="lg:col-span-6 space-y-5 text-center lg:text-right max-w-2xl lg:max-w-none mx-auto lg:mx-0"
+            >
+              <div id="breadcrumb-placeholder"></div>
+              <h1
+                class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-[#10243D]"
+              >
+                تواصل معنا <br /><span class="text-[#0076A8]"
+                  >نحن هنا لمساعدتك</span
+                >
+              </h1>
+              <p
+                class="text-slate-600 text-sm sm:text-base lg:text-lg leading-relaxed max-w-xl mx-auto lg:mx-0"
+              >
+                هل لديك استفسار، أو تحتاج إلى دعم فني، أو ترغب في بناء شراكة
+                تعليمية؟ تواصل مع فريق EMicroLearn وسيسعدنا الرد عليك.
+              </p>
+              <div
+                class="flex flex-wrap justify-center lg:justify-start gap-4 pt-2"
+              >
+                <a
+                  href="#contact-form"
+                  class="bg-[#E953A0] hover:bg-[#d6418e] text-white font-bold px-7 py-3 rounded-full shadow-md transition"
+                  >أرسل استفسارك &larr;</a
+                >
+                <a
+                  href="services.html"
+                  class="bg-white hover:bg-slate-50 text-[#0076A8] font-bold px-7 py-3 rounded-full border border-[#0076A8]/30 transition"
+                  >استكشف خدماتنا</a
+                >
+              </div>
+            </div>
+
+            <!-- العمود الثاني في RTL = جهة اليسار (متروك فارغاً لإبراز الصورة) -->
+            <div class="hidden lg:block lg:col-span-6"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. بطاقات التواصل الأربع -->
+      <section
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-20"
+      >
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div
+            class="bg-white p-5 rounded-2xl shadow-md border border-slate-100 flex items-start gap-4"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-[#0076A8]/10 text-[#0076A8] flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="phone-call" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sm text-[#10243D]">اتصل بنا</h3>
+              <p class="text-xs font-bold text-[#0076A8] mt-1" dir="ltr">
+                (+970) 2 123 4567
+              </p>
+              <p class="text-[11px] text-slate-500 mt-0.5">
+                الأحد – الخميس: 9:00 ص – 7:30 م
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-5 rounded-2xl shadow-md border border-slate-100 flex items-start gap-4"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-[#E953A0]/10 text-[#E953A0] flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="mail" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sm text-[#10243D]">راسلنا بريدياً</h3>
+              <p class="text-xs font-bold text-[#0076A8] mt-1">
+                info@emicrolearn.com
+              </p>
+              <p class="text-[11px] text-slate-500 mt-0.5">نرد خلال 24 ساعة</p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-5 rounded-2xl shadow-md border border-slate-100 flex items-start gap-4"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-[#36C4DF]/15 text-[#0076A8] flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="map-pin" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sm text-[#10243D]">موقعنا</h3>
+              <p class="text-xs font-bold text-[#0076A8] mt-1">فلسطين</p>
+              <p class="text-[11px] text-slate-500 mt-0.5">
+                البيرة، الضفة الغربية
+              </p>
+            </div>
+          </div>
+
+          <div
+            class="bg-white p-5 rounded-2xl shadow-md border border-slate-100 flex items-start gap-4"
+          >
+            <div
+              class="w-12 h-12 rounded-xl bg-purple-500/10 text-purple-600 flex items-center justify-center shrink-0"
+            >
+              <i data-lucide="clock" class="w-6 h-6"></i>
+            </div>
+            <div>
+              <h3 class="font-bold text-sm text-[#10243D]">ساعات العمل</h3>
+              <p class="text-xs font-bold text-[#0076A8] mt-1">
+                الأحد – الخميس: 9:00 ص – 7:30 م
+              </p>
+              <p class="text-[11px] text-slate-500 mt-0.5">الجمعة: مغلق</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. نموذج الاتصال والخريطة -->
+      <section
+        id="contact-form"
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16"
+      >
+        <div class="grid lg:grid-cols-12 gap-8">
+          <!-- النموذج -->
+          <div
+            class="lg:col-span-6 bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-slate-100"
+          >
+            <h2 class="text-2xl font-bold text-[#10243D]">أرسل لنا رسالة</h2>
+            <p class="text-xs sm:text-sm text-slate-500 mt-1 mb-6">
+              املأ النموذج أدناه وسيتواصل معك فريقنا في أقرب وقت.
+            </p>
+
+            <form id="inquiry-form" class="space-y-4">
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label
+                    for="full-name"
+                    class="block text-xs font-bold text-slate-700 mb-1"
+                    >الاسم الكامل *</label
+                  >
+                  <input
+                    id="full-name"
+                    type="text"
+                    required
+                    placeholder="أدخل اسمك الكامل"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#0076A8]"
+                  />
+                </div>
+                <div>
+                  <label
+                    for="email-addr"
+                    class="block text-xs font-bold text-slate-700 mb-1"
+                    >البريد الإلكتروني *</label
+                  >
+                  <input
+                    id="email-addr"
+                    type="email"
+                    required
+                    placeholder="name@example.com"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#0076A8]"
+                  />
+                </div>
+              </div>
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div>
+                  <label
+                    for="phone-num"
+                    class="block text-xs font-bold text-slate-700 mb-1"
+                    >رقم الهاتف</label
+                  >
+                  <input
+                    id="phone-num"
+                    type="tel"
+                    placeholder="+970 5X XXX XXXX"
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#0076A8]"
+                  />
+                </div>
+                <div>
+                  <label
+                    for="subject-sel"
+                    class="block text-xs font-bold text-slate-700 mb-1"
+                    >الموضوع *</label
+                  >
+                  <select
+                    id="subject-sel"
+                    required
+                    class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm bg-white focus:outline-none focus:border-[#0076A8]"
+                  >
+                    <option value="">اختر موضوع الرسالة</option>
+                    <option value="demo">طلب عرض تجريبي (Demo)</option>
+                    <option value="partnership">شراكة مدارس أو مؤسسات</option>
+                    <option value="support">الدعم الفني</option>
+                    <option value="general">استفسار عام</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label
+                  for="message-txt"
+                  class="block text-xs font-bold text-slate-700 mb-1"
+                  >نص الرسالة *</label
+                >
+                <textarea
+                  id="message-txt"
+                  rows="4"
+                  required
+                  placeholder="اكتب رسالتك هنا..."
+                  class="w-full px-3.5 py-2.5 rounded-xl border border-slate-200 text-sm focus:outline-none focus:border-[#0076A8]"
+                ></textarea>
+              </div>
+              <div class="flex items-center justify-between pt-2">
+                <label
+                  class="flex items-center gap-2 text-xs text-slate-600 cursor-pointer"
+                >
+                  <input
+                    type="checkbox"
+                    required
+                    class="rounded text-[#0076A8]"
+                  />
+                  <span>أؤكد صحة البيانات المدخلة</span>
+                </label>
+                <button
+                  type="submit"
+                  class="bg-[#E953A0] hover:bg-[#d6418e] text-white font-bold text-sm px-7 py-3 rounded-full shadow-md transition"
+                >
+                  إرسال الرسالة &larr;
+                </button>
+              </div>
+              <p
+                id="form-feedback"
+                class="hidden text-xs font-semibold text-[#0076A8] bg-[#0076A8]/10 p-3 rounded-xl border border-[#0076A8]/20"
+              >
+                وضع المعاينة (واجهة أمامية): تم التحقق من المدخلات بنجاح. سيتم
+                تفعيل الإرسال الفعلي عند الربط الخلفي.
+              </p>
+            </form>
+          </div>
+
+          <!-- الخريطة والمقر -->
+          <div class="lg:col-span-6 space-y-6">
+            <div
+              class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 h-60 relative"
+            >
+              <iframe
+                title="موقع EMicroLearn على الخريطة"
+                class="w-full h-full border-0"
+                loading="lazy"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=35.1950%2C31.9000%2C35.2350%2C31.9250&amp;layer=mapnik&amp;marker=31.9125%2C35.2150"
+              ></iframe>
+            </div>
+            <div
+              class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col sm:flex-row gap-5 items-center"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=500&q=80"
+                alt="مقر EMicroLearn"
+                class="w-full sm:w-44 h-32 object-cover rounded-xl shrink-0"
+              />
+              <div class="space-y-2">
+                <h3 class="text-lg font-bold text-[#10243D]">مقرنا الرئيسي</h3>
+                <p class="text-xs text-slate-600 flex items-center gap-2">
+                  <i
+                    data-lucide="map-pin"
+                    class="w-4 h-4 text-[#0076A8] shrink-0"
+                  ></i>
+                  المقر الرئيسي لـ EMicroLearn، البيرة، الضفة الغربية، فلسطين
+                </p>
+                <p class="text-xs text-slate-600 flex items-center gap-2">
+                  <i
+                    data-lucide="phone"
+                    class="w-4 h-4 text-[#0076A8] shrink-0"
+                  ></i>
+                  <span dir="ltr">(+970) 2 123 4567</span>
+                </p>
+                <p class="text-xs text-slate-600 flex items-center gap-2">
+                  <i
+                    data-lucide="mail"
+                    class="w-4 h-4 text-[#E953A0] shrink-0"
+                  ></i>
+                  info@emicrolearn.com
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. الأسئلة الشائعة (FAQ) -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+        <div
+          class="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-slate-100 grid lg:grid-cols-12 gap-8 items-start"
+        >
+          <div class="lg:col-span-4 space-y-3">
+            <div
+              class="w-12 h-12 rounded-2xl bg-[#0076A8]/10 text-[#0076A8] flex items-center justify-center"
+            >
+              <i data-lucide="help-circle" class="w-6 h-6"></i>
+            </div>
+            <h2 class="text-2xl font-bold text-[#10243D]">الأسئلة الشائعة</h2>
+            <p class="text-xs sm:text-sm text-slate-500 leading-relaxed">
+              إجابات سريعة على أكثر الأسئلة شيوعاً حول منصتنا، العروض التجريبية،
+              ودعم المؤسسات التعليمية.
+            </p>
+          </div>
+          <div class="lg:col-span-8 space-y-3">
+            <details
+              class="group bg-[#F4F8FC] rounded-xl p-4 border border-slate-100"
+              open
+            >
+              <summary
+                class="font-bold text-sm text-[#10243D] cursor-pointer flex justify-between items-center"
+              >
+                <span>ما الخدمات التي تقدمها منصة EMicroLearn؟</span>
+                <i
+                  data-lucide="plus"
+                  class="w-4 h-4 text-[#0076A8] group-open:rotate-45 transition"
+                ></i>
+              </summary>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                نقدم الكتب التفاعلية متعددة الوسائط، برامج تعليم اللغات، الحصص
+                الافتراضية المباشرة، المكتبة الرقمية، الألعاب التعليمية،
+                واستراتيجيات التعليم الحديثة.
+              </p>
+            </details>
+            <details
+              class="group bg-[#F4F8FC] rounded-xl p-4 border border-slate-100"
+            >
+              <summary
+                class="font-bold text-sm text-[#10243D] cursor-pointer flex justify-between items-center"
+              >
+                <span>كيف يمكنني طلب عرض تجريبي أو شراكة؟</span>
+                <i
+                  data-lucide="plus"
+                  class="w-4 h-4 text-[#0076A8] group-open:rotate-45 transition"
+                ></i>
+              </summary>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                يمكنك تعبئة نموذج التواصل أعلاه واختيار "طلب عرض تجريبي" أو
+                "شراكة مدارس"، وسيتواصل معك فريقنا خلال 24 ساعة لترتيب جلسة
+                تعريفية.
+              </p>
+            </details>
+            <details
+              class="group bg-[#F4F8FC] rounded-xl p-4 border border-slate-100"
+            >
+              <summary
+                class="font-bold text-sm text-[#10243D] cursor-pointer flex justify-between items-center"
+              >
+                <span>هل توفرون دعماً للمدارس والمؤسسات التعليمية؟</span>
+                <i
+                  data-lucide="plus"
+                  class="w-4 h-4 text-[#0076A8] group-open:rotate-45 transition"
+                ></i>
+              </summary>
+              <p class="text-xs text-slate-600 mt-2 leading-relaxed">
+                نعم، نوفر تدريباً متكاملاً للمعلمين، ومواءمة للمناهج الدراسية،
+                ودعماً فنياً مستمراً للمدارس والمؤسسات.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. بانر الدعوة للتواصل -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+        <div
+          class="contact-cta-bg rounded-3xl p-8 sm:p-10 text-white flex flex-col lg:flex-row items-center justify-between gap-6 shadow-xl"
+        >
+          <div class="space-y-2 max-w-2xl text-center lg:text-right">
+            <h2 class="text-2xl sm:text-3xl font-bold">
+              لنبني معاً تجارب تعليمية أفضل
+            </h2>
+            <p class="text-slate-100 text-sm sm:text-base">
+              تعاون مع EMicroLearn لتقديم حلول تعليمية مبتكرة وشاملة وتفاعلية
+              لطلابك.
+            </p>
+          </div>
+          <a
+            href="#contact-form"
+            class="shrink-0 bg-white text-[#0076A8] hover:bg-slate-100 font-bold px-8 py-3.5 rounded-full shadow-lg transition"
+          >
+            تواصل مع فريقنا &larr;
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Unified Footer -->
+    <div id="footer-placeholder"></div>
+
+    <script src="../components/header.js"></script>
+    <script src="../components/breadcrumb.js"></script>
+    <script src="../components/footer.js"></script>
+    <script>
+      lucide.createIcons();
+      const form = document.getElementById("inquiry-form");
+      const feedback = document.getElementById("form-feedback");
+      if (form && feedback) {
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          feedback.classList.remove("hidden");
+          form.reset();
+        });
+      }
+    </script>
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>

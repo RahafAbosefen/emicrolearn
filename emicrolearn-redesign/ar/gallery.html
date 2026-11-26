@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>معرض الصور | EMicroLearn</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="../assets/css/style.css" />
+    <link rel="stylesheet" href="../assets/css/subpages.css" />
+  </head>
+  <body data-page="gallery.html" data-title="معرض الصور">
+    <div id="header-placeholder"></div>
+
+    <main class="pb-16">
+      <!-- Page Hero -->
+      <section
+        class="bg-gradient-to-b from-[#E6F4FA] to-[#F4F8FC] pt-10 pb-12 border-b border-slate-100"
+      >
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div id="breadcrumb-placeholder"></div>
+
+          <div class="max-w-3xl mt-4">
+            <span
+              class="inline-flex items-center gap-1.5 bg-white text-[#0076A8] text-xs font-bold px-4 py-1.5 rounded-full shadow-sm border border-slate-100"
+            >
+              <i data-lucide="images" class="w-3.5 h-3.5 text-[#E953A0]"></i>
+              لقطات من بيئتنا التعليمية
+            </span>
+            <h1
+              class="text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-[#10243D] mt-4"
+            >
+              معرض <span class="text-[#0076A8]">الصور</span> والفعاليات
+            </h1>
+            <p
+              class="text-slate-600 text-sm sm:text-base lg:text-lg leading-relaxed mt-3"
+            >
+              استكشف جانباً من تجارب التعلم التفاعلي، الفصول الافتراضية، الكتب
+              الرقمية، وورش العمل التدريبية مع المدارس والطلاب.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Soft Lavender/Blue Framed Container for Gallery -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10">
+        <div
+          class="relative rounded-[2rem] bg-gradient-to-br from-[#EEF2FF] via-[#F3E8FF]/60 to-[#E0F2FE] p-6 sm:p-10 lg:p-12 border border-[#E0E7FF] shadow-sm overflow-hidden"
+        >
+          <!-- Subtle Decorative Glow -->
+          <div
+            class="pointer-events-none absolute -top-24 -left-24 w-72 h-72 rounded-full bg-[#36C4DF]/15 blur-3xl"
+          ></div>
+          <div
+            class="pointer-events-none absolute -bottom-24 -right-24 w-72 h-72 rounded-full bg-[#E953A0]/10 blur-3xl"
+          ></div>
+
+          <div class="relative z-10">
+            <!-- Filter Buttons -->
+            <div
+              class="flex flex-wrap items-center justify-center gap-3 mb-10"
+              id="gallery-filters"
+            >
+              <button
+                data-filter="all"
+                class="filter-btn active px-5 py-2.5 rounded-full text-sm font-bold bg-[#0076A8] text-white shadow-sm transition"
+              >
+                جميع الصور
+              </button>
+              <button
+                data-filter="classrooms"
+                class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-white/90 text-slate-700 border border-indigo-100 hover:border-[#0076A8] hover:text-[#0076A8] transition"
+              >
+                الفصول الافتراضية
+              </button>
+              <button
+                data-filter="books"
+                class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-white/90 text-slate-700 border border-indigo-100 hover:border-[#0076A8] hover:text-[#0076A8] transition"
+              >
+                الكتب التفاعلية
+              </button>
+              <button
+                data-filter="events"
+                class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold bg-white/90 text-slate-700 border border-indigo-100 hover:border-[#0076A8] hover:text-[#0076A8] transition"
+              >
+                ورش العمل والفعاليات
+              </button>
+            </div>
+
+            <!-- Responsive Gallery Grid -->
+            <div
+              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"
+              id="gallery-grid"
+            >
+              <!-- Item 1 -->
+              <div
+                class="gallery-item group relative rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-xl border border-white/80 cursor-pointer transition duration-300"
+                data-category="classrooms"
+                data-src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=1000&q=80"
+                data-title="حصة تفاعلية مباشرة في العلوم"
+                data-desc="تفاعل الطلاب مع المعلم عبر السبورة الذكية في بيئة صفية رقمية حديثة."
+              >
+                <div class="aspect-[4/3] overflow-hidden bg-slate-100 relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=800&q=80"
+                    alt="حصة تفاعلية مباشرة في العلوم"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#10243D]/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition"
+                  ></div>
+                </div>
+                <div class="p-4 flex items-center justify-between">
+                  <div>
+                    <span class="text-xs font-bold text-[#E953A0]"
+                      >الفصول الافتراضية</span
+                    >
+                    <h3 class="text-base font-bold text-[#10243D] mt-0.5">
+                      حصة تفاعلية مباشرة في العلوم
+                    </h3>
+                  </div>
+                  <span
+                    class="w-9 h-9 rounded-full bg-[#EEF2FF] text-[#0076A8] flex items-center justify-center group-hover:bg-[#0076A8] group-hover:text-white transition"
+                  >
+                    <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Item 2 -->
+              <div
+                class="gallery-item group relative rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-xl border border-white/80 cursor-pointer transition duration-300"
+                data-category="books"
+                data-src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=1000&q=80"
+                data-title="الكتب التفاعلية على الأجهزة اللوحية"
+                data-desc="تجربة قراءة معززة بالصوتيات والتمارين الفورية للطلاب في الصف."
+              >
+                <div class="aspect-[4/3] overflow-hidden bg-slate-100 relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80"
+                    alt="الكتب التفاعلية على الأجهزة اللوحية"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#10243D]/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition"
+                  ></div>
+                </div>
+                <div class="p-4 flex items-center justify-between">
+                  <div>
+                    <span class="text-xs font-bold text-[#0076A8]"
+                      >الكتب التفاعلية</span
+                    >
+                    <h3 class="text-base font-bold text-[#10243D] mt-0.5">
+                      الكتب التفاعلية على الأجهزة اللوحية
+                    </h3>
+                  </div>
+                  <span
+                    class="w-9 h-9 rounded-full bg-[#EEF2FF] text-[#0076A8] flex items-center justify-center group-hover:bg-[#0076A8] group-hover:text-white transition"
+                  >
+                    <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Item 3 -->
+              <div
+                class="gallery-item group relative rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-xl border border-white/80 cursor-pointer transition duration-300"
+                data-category="events"
+                data-src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=1000&q=80"
+                data-title="ورشة تدريب المعلمين الرقمي"
+                data-desc="تأهيل الكوادر التعليمية لاستخدام أحدث أدوات التعليم الإلكتروني."
+              >
+                <div class="aspect-[4/3] overflow-hidden bg-slate-100 relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=800&q=80"
+                    alt="ورشة تدريب المعلمين الرقمي"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#10243D]/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition"
+                  ></div>
+                </div>
+                <div class="p-4 flex items-center justify-between">
+                  <div>
+                    <span class="text-xs font-bold text-[#E953A0]"
+                      >ورش العمل والفعاليات</span
+                    >
+                    <h3 class="text-base font-bold text-[#10243D] mt-0.5">
+                      ورشة تدريب المعلمين الرقمي
+                    </h3>
+                  </div>
+                  <span
+                    class="w-9 h-9 rounded-full bg-[#EEF2FF] text-[#0076A8] flex items-center justify-center group-hover:bg-[#0076A8] group-hover:text-white transition"
+                  >
+                    <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Item 4 -->
+              <div
+                class="gallery-item group relative rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-xl border border-white/80 cursor-pointer transition duration-300"
+                data-category="books"
+                data-src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=1000&q=80"
+                data-title="المكتبة الرقمية وقصص الأطفال"
+                data-desc="مجموعة قصصية مصورة لتعزيز مهارات القراءة المبكرة والاستيعاب."
+              >
+                <div class="aspect-[4/3] overflow-hidden bg-slate-100 relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=80"
+                    alt="المكتبة الرقمية وقصص الأطفال"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#10243D]/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition"
+                  ></div>
+                </div>
+                <div class="p-4 flex items-center justify-between">
+                  <div>
+                    <span class="text-xs font-bold text-[#0076A8]"
+                      >الكتب التفاعلية</span
+                    >
+                    <h3 class="text-base font-bold text-[#10243D] mt-0.5">
+                      المكتبة الرقمية وقصص الأطفال
+                    </h3>
+                  </div>
+                  <span
+                    class="w-9 h-9 rounded-full bg-[#EEF2FF] text-[#0076A8] flex items-center justify-center group-hover:bg-[#0076A8] group-hover:text-white transition"
+                  >
+                    <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Item 5 -->
+              <div
+                class="gallery-item group relative rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-xl border border-white/80 cursor-pointer transition duration-300"
+                data-category="classrooms"
+                data-src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=1000&q=80"
+                data-title="مختبر اللغات التفاعلي"
+                data-desc="تدريبات النطق والمحادثة الجماعية باللغتين العربية والإنجليزية."
+              >
+                <div class="aspect-[4/3] overflow-hidden bg-slate-100 relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1588072432836-e10032774350?auto=format&fit=crop&w=800&q=80"
+                    alt="مختبر اللغات التفاعلي"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#10243D]/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition"
+                  ></div>
+                </div>
+                <div class="p-4 flex items-center justify-between">
+                  <div>
+                    <span class="text-xs font-bold text-[#E953A0]"
+                      >الفصول الافتراضية</span
+                    >
+                    <h3 class="text-base font-bold text-[#10243D] mt-0.5">
+                      مختبر اللغات التفاعلي
+                    </h3>
+                  </div>
+                  <span
+                    class="w-9 h-9 rounded-full bg-[#EEF2FF] text-[#0076A8] flex items-center justify-center group-hover:bg-[#0076A8] group-hover:text-white transition"
+                  >
+                    <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                  </span>
+                </div>
+              </div>
+
+              <!-- Item 6 -->
+              <div
+                class="gallery-item group relative rounded-2xl overflow-hidden bg-white shadow-sm hover:shadow-xl border border-white/80 cursor-pointer transition duration-300"
+                data-category="events"
+                data-src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1000&q=80"
+                data-title="معرض الابتكار التربوي السنوي"
+                data-desc="استعراض أحدث حلول الألعاب التعليمية والمناهج الذكية."
+              >
+                <div class="aspect-[4/3] overflow-hidden bg-slate-100 relative">
+                  <img
+                    src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=80"
+                    alt="معرض الابتكار التربوي السنوي"
+                    class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                  />
+                  <div
+                    class="absolute inset-0 bg-gradient-to-t from-[#10243D]/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition"
+                  ></div>
+                </div>
+                <div class="p-4 flex items-center justify-between">
+                  <div>
+                    <span class="text-xs font-bold text-[#E953A0]"
+                      >ورش العمل والفعاليات</span
+                    >
+                    <h3 class="text-base font-bold text-[#10243D] mt-0.5">
+                      معرض الابتكار التربوي السنوي
+                    </h3>
+                  </div>
+                  <span
+                    class="w-9 h-9 rounded-full bg-[#EEF2FF] text-[#0076A8] flex items-center justify-center group-hover:bg-[#0076A8] group-hover:text-white transition"
+                  >
+                    <i data-lucide="maximize-2" class="w-4 h-4"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Banner with Layered Background Grid + Overlay -->
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-14">
+        <div class="relative rounded-3xl overflow-hidden shadow-xl">
+          <!-- Bottom Layer: Image Grid Background (z-index: 0) -->
+          <div class="absolute inset-0 z-0 grid grid-cols-3 opacity-35">
+            <img
+              src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=60"
+              alt=""
+              class="w-full h-full object-cover"
+            />
+            <img
+              src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=600&q=60"
+              alt=""
+              class="w-full h-full object-cover"
+            />
+            <img
+              src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=60"
+              alt=""
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <!-- Transparent Tinted Overlay for Readability (z-index: 1) -->
+          <div
+            class="absolute inset-0 z-[1] bg-gradient-to-l from-[#10243D]/95 via-[#0076A8]/90 to-[#312E81]/90"
+          ></div>
+
+          <!-- Foreground Content (z-index: 2) -->
+          <div
+            class="relative z-[2] p-8 sm:p-10 text-white flex flex-col lg:flex-row items-center justify-between gap-6"
+          >
+            <div class="space-y-2 max-w-2xl text-center lg:text-right">
+              <h2 class="text-2xl sm:text-3xl font-bold">
+                هل ترغب بتنظيم ورشة عمل أو عرض توضيحي لمدرستك؟
+              </h2>
+              <p class="text-slate-100 text-sm sm:text-base">
+                فريقنا جاهز لتقديم عرض عملي متكامل لمنصة EMicroLearn وحلولها
+                التعليمية.
+              </p>
+            </div>
+            <a
+              href="contact.html"
+              class="shrink-0 bg-[#E953A0] hover:bg-[#d6418e] text-white font-bold px-8 py-3.5 rounded-full shadow-lg transition"
+            >
+              تواصل معنا &larr;
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div
+      id="lightbox-modal"
+      class="hidden fixed inset-0 z-50 bg-[#10243D]/90 backdrop-blur-sm flex items-center justify-center p-4"
+    >
+      <div
+        class="relative max-w-4xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl"
+      >
+        <button
+          id="lightbox-close"
+          aria-label="Close"
+          class="absolute top-4 left-4 z-10 w-10 h-10 rounded-full bg-white/90 text-[#10243D] hover:bg-[#E953A0] hover:text-white flex items-center justify-center shadow transition"
+        >
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+
+        <div class="aspect-video bg-slate-900 flex items-center justify-center">
+          <img
+            id="lightbox-img"
+            src=""
+            alt=""
+            class="w-full h-full object-contain"
+          />
+        </div>
+
+        <div class="p-6 flex items-center justify-between gap-4">
+          <div>
+            <h3
+              id="lightbox-title"
+              class="text-lg sm:text-xl font-bold text-[#10243D]"
+            ></h3>
+            <p id="lightbox-desc" class="text-sm text-slate-600 mt-1"></p>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button
+              id="lightbox-prev"
+              aria-label="Previous"
+              class="w-10 h-10 rounded-full border border-slate-200 hover:bg-[#0076A8] hover:text-white flex items-center justify-center transition"
+            >
+              <i data-lucide="chevron-right" class="w-5 h-5"></i>
+            </button>
+            <button
+              id="lightbox-next"
+              aria-label="Next"
+              class="w-10 h-10 rounded-full border border-slate-200 hover:bg-[#0076A8] hover:text-white flex items-center justify-center transition"
+            >
+              <i data-lucide="chevron-left" class="w-5 h-5"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="footer-placeholder"></div>
+
+    <script src="../components/header.js"></script>
+    <script src="../components/breadcrumb.js"></script>
+    <script src="../components/footer.js"></script>
+    <script>
+      lucide.createIcons();
+
+      const filterBtns = document.querySelectorAll(".filter-btn");
+      const galleryItems = Array.from(
+        document.querySelectorAll(".gallery-item"),
+      );
+      const modal = document.getElementById("lightbox-modal");
+      const modalImg = document.getElementById("lightbox-img");
+      const modalTitle = document.getElementById("lightbox-title");
+      const modalDesc = document.getElementById("lightbox-desc");
+      let currentIndex = 0;
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          filterBtns.forEach((b) => {
+            b.classList.remove("bg-[#0076A8]", "text-white", "active");
+            b.classList.add("bg-white/90", "text-slate-700");
+          });
+          btn.classList.add("bg-[#0076A8]", "text-white", "active");
+          btn.classList.remove("bg-white/90", "text-slate-700");
+
+          const filter = btn.dataset.filter;
+          galleryItems.forEach((item) => {
+            if (filter === "all" || item.dataset.category === filter) {
+              item.classList.remove("hidden");
+            } else {
+              item.classList.add("hidden");
+            }
+          });
+        });
+      });
+
+      function openLightbox(index) {
+        currentIndex = index;
+        const item = galleryItems[currentIndex];
+        modalImg.src = item.dataset.src;
+        modalTitle.textContent = item.dataset.title;
+        modalDesc.textContent = item.dataset.desc;
+        modal.classList.remove("hidden");
+      }
+
+      galleryItems.forEach((item, idx) => {
+        item.addEventListener("click", () => openLightbox(idx));
+      });
+
+      document
+        .getElementById("lightbox-close")
+        .addEventListener("click", () => modal.classList.add("hidden"));
+      modal.addEventListener("click", (e) => {
+        if (e.target === modal) modal.classList.add("hidden");
+      });
+
+      document.getElementById("lightbox-next").addEventListener("click", () => {
+        openLightbox((currentIndex + 1) % galleryItems.length);
+      });
+      document.getElementById("lightbox-prev").addEventListener("click", () => {
+        openLightbox(
+          (currentIndex - 1 + galleryItems.length) % galleryItems.length,
+        );
+      });
+    </script>
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>

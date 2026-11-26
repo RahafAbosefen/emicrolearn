@@ -1,0 +1,41 @@
+/* =========================================================
+   Home Page Specific Styles (Shared between EN & AR)
+   ========================================================= */
+
+/* Smooth slide fade transition */
+.hero-slide {
+  animation: heroFadeIn 0.45s ease-in-out;
+}
+
+@keyframes heroFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Directional Hero Gradients */
+html[dir="ltr"] .hero-banner-bg {
+  background: linear-gradient(135deg, #072b49 0%, #006a99 55%, #1197bc 100%);
+}
+
+html[dir="rtl"] .hero-banner-bg {
+  background: linear-gradient(225deg, #072b49 0%, #006a99 55%, #1197bc 100%);
+}
+
+/* Service & Blog Card Hover Elevation */
+.home-service-card,
+.home-blog-card {
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.home-service-card:hover,
+.home-blog-card:hover {
+  transform: translateY(-4px);
+}

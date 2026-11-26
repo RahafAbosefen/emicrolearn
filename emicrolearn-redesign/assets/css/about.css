@@ -1,0 +1,29 @@
+/* =========================================================
+   About Page Specific Styles (Shared between EN & AR)
+   ========================================================= */
+
+html[dir="ltr"] .about-hero-overlay {
+  background: linear-gradient(
+    90deg,
+    rgba(244, 248, 252, 0.92) 0%,
+    rgba(230, 244, 250, 0.65) 48%,
+    rgba(230, 244, 250, 0) 100%
+  );
+}
+
+html[dir="rtl"] .about-hero-overlay {
+  background: linear-gradient(
+    270deg,
+    rgba(244, 248, 252, 0.92) 0%,
+    rgba(230, 244, 250, 0.65) 48%,
+    rgba(230, 244, 250, 0) 100%
+  );
+}
+
+html[dir="ltr"] .about-cta-bg {
+  background: linear-gradient(90deg, #0076a8 0%, #1089bd 50%, #36c4df 100%);
+}
+
+html[dir="rtl"] .about-cta-bg {
+  background: linear-gradient(270deg, #0076a8 0%, #1089bd 50%, #36c4df 100%);
+}
